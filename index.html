@@ -1,0 +1,1188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Birthday Facts for India — What Happened the Day You Were Born?</title>
+<meta name="description" content="Enter your birthdate and unlock your Indian birthday story: rashi, nakshatra, Bollywood of your birth year, cricket, rupee prices and Cartoon Network–Pogo nostalgia." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+  body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+</style>
+<style>
+  :root{
+    --bg1:#fff6ec; --bg2:#fdeef6; --bg3:#eef0ff;
+    --ink:#2c2145; --muted:#6b5f85; --card:#ffffff; --card2:#fff9f2;
+    --line:#f0ddf0; --pink:#e91e7f; --orange:#f97316; --purple:#7c3aed;
+    --teal:#0d9488; --marigold:#f59e0b; --shadow:0 18px 45px rgba(124,58,237,.14);
+    --chip:#fdf0f7;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg1:#1a1130; --bg2:#221239; --bg3:#141a38;
+      --ink:#f6efff; --muted:#c3b6e2; --card:#251847; --card2:#2b1c52;
+      --line:#3d2a6b; --shadow:0 18px 45px rgba(0,0,0,.45); --chip:#32205e;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{animation:none!important;transition:none!important} }
+  body{
+    margin:0; color:var(--ink);
+    font-family:"Mukta",system-ui,-apple-system,"Segoe UI",sans-serif;
+    background:linear-gradient(160deg,var(--bg1) 0%,var(--bg2) 48%,var(--bg3) 100%);
+    min-height:100vh; overflow-x:hidden;
+  }
+  h1,h2,h3,.display{font-family:"Baloo 2","Mukta",sans-serif; line-height:1.08; margin:0}
+  p{margin:0}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px 70px;position:relative}
+  /* confetti */
+  .confetti{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+  .confetti i{position:absolute;width:9px;height:5px;border-radius:2px;opacity:.55;transform:rotate(24deg)}
+  .hero{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:52px 0 30px}
+  .kicker{display:inline-flex;gap:8px;align-items:center;background:var(--chip);border:1px solid var(--line);
+    padding:6px 14px;border-radius:999px;font-weight:700;font-size:.86rem;color:var(--purple)}
+  @media (prefers-color-scheme: dark){ .kicker{color:#d8c8ff} }
+  .hero h1{font-size:clamp(2.6rem,6.2vw,4.4rem);font-weight:800;margin:18px 0 16px}
+  .hero h1 .grad{background:linear-gradient(92deg,var(--pink),var(--purple) 55%,var(--orange));
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero .lede{font-size:1.13rem;color:var(--muted);max-width:30rem;line-height:1.55}
+  .hero .lede b{color:var(--ink)}
+  .tryrow{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px;align-items:center}
+  .tryrow span{font-size:.9rem;color:var(--muted);font-weight:600}
+  .chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;
+    padding:8px 15px;font:inherit;font-weight:700;font-size:.92rem;cursor:pointer;min-height:40px}
+  .chip:hover{border-color:var(--pink);color:var(--pink)}
+  .picker{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);padding:26px}
+  .picker h2{font-size:1.32rem;font-weight:700;display:flex;gap:10px;align-items:center}
+  .picker label{display:block;font-weight:700;font-size:.86rem;margin:18px 0 7px;color:var(--muted)}
+  .picker input[type="text"]{width:100%;font:inherit;font-size:1.05rem;padding:12px 15px;border-radius:14px;
+    border:1.5px solid var(--line);background:var(--card2);color:var(--ink);min-height:50px}
+  .picker input[type="text"]:focus,.picker select:focus{outline:3px solid rgba(233,30,127,.35);border-color:var(--pink)}
+  .daterow{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:11px}
+  .daterow select{width:100%;font:inherit;font-weight:700;font-size:1.06rem;text-align:center;
+    padding:13px 6px;border-radius:16px;border:1.5px solid var(--line);background:var(--card2);color:var(--ink);min-height:54px;cursor:pointer}
+  .daterow small{display:block;text-align:center;margin-top:6px;font-weight:700;letter-spacing:.14em;
+    font-size:.7rem;color:var(--muted)}
+  .unlock{width:100%;margin-top:22px;border:0;cursor:pointer;color:#fff;font-family:"Baloo 2",sans-serif;
+    font-weight:800;font-size:1.28rem;padding:17px 18px;border-radius:20px;min-height:64px;
+    background:linear-gradient(92deg,var(--pink),var(--purple) 60%,var(--orange));
+    box-shadow:0 14px 30px rgba(233,30,127,.32)}
+  .unlock:hover{filter:brightness(1.06)}
+  .unlock:active{transform:translateY(1px)}
+  .fineprint{margin-top:13px;font-size:.88rem;color:var(--muted);text-align:center}
+  .err{display:none;margin-top:13px;background:#fde8f1;color:#9d1457;border-radius:12px;padding:10px 14px;font-weight:600}
+  @media (prefers-color-scheme: dark){ .err{background:#4a1430;color:#ffc7dd} }
+  /* report */
+  #report{display:none;position:relative;z-index:1;margin-top:26px}
+  #report.show{display:block;animation:rise .55s ease both}
+  @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  .banner{background:linear-gradient(120deg,var(--pink),var(--purple) 58%,var(--orange));color:#fff;
+    border-radius:28px;padding:30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .banner h2{font-size:clamp(1.8rem,4.4vw,2.7rem);font-weight:800}
+  .banner p{margin-top:9px;font-size:1.08rem;opacity:.95;max-width:44rem;line-height:1.5}
+  .banner .tag{display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;
+    padding:4px 13px;font-weight:700;font-size:.85rem;margin-bottom:12px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+  .grid.two{grid-template-columns:repeat(2,1fr)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(124,58,237,.07)}
+  .card h3{font-size:1.18rem;font-weight:700;display:flex;align-items:center;gap:9px;margin-bottom:12px}
+  .card h3 .ico{font-size:1.25rem}
+  .big{font-family:"Baloo 2",sans-serif;font-size:1.75rem;font-weight:800;line-height:1.15}
+  .sub{color:var(--muted);line-height:1.5;margin-top:6px}
+  .rows{display:grid;gap:0}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px dashed var(--line)}
+  .row:last-child{border-bottom:0}
+  .row .k{color:var(--muted);font-weight:600}
+  .row .v{font-weight:700;text-align:right}
+  .pricegrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .price{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:14px}
+  .price .amt{font-family:"Baloo 2",sans-serif;font-size:1.45rem;font-weight:800;color:var(--pink)}
+  .price .what{font-weight:700;margin-top:2px}
+  .price .then{color:var(--muted);font-size:.88rem}
+  ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  ul.clean li{display:flex;gap:10px;line-height:1.45}
+  ul.clean li::before{content:"✦";color:var(--marigold);flex:none}
+  .famous li{align-items:baseline}
+  .famous .yr{margin-left:auto;color:var(--muted);font-weight:700;flex:none}
+  .note{font-size:.85rem;color:var(--muted);margin-top:12px;line-height:1.45}
+  /* bachpan ka TV */
+  .tvcard{background:#17122b;color:#f4efff;border-color:#34265e;padding:0;overflow:hidden}
+  .tvcard .tvhead{padding:22px 22px 4px}
+  .tvcard h3{color:#fff;font-size:1.35rem}
+  .tvcard .tvintro{color:#cfc3f2;line-height:1.55;max-width:46rem}
+  .tvcard .tvintro b{color:#ffd166}
+  .channels{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:18px 22px 6px}
+  .channel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:16px}
+  .chanbadge{display:inline-block;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:.92rem;
+    letter-spacing:.04em;padding:5px 12px;border-radius:8px;margin-bottom:11px;color:#fff}
+  .chanbadge.cn{color:#111;background:
+    repeating-conic-gradient(#fff 0% 25%, #d9d9d9 0% 50%) 0 0/14px 14px}
+  .chanbadge.pogo{background:linear-gradient(92deg,#f97316,#e91e7f)}
+  .chanbadge.hungama{background:#f59e0b;color:#3a2403}
+  .chanbadge.dd{background:#0d9488}
+  .chanbadge.nick{background:#f97316}
+  .chanbadge.ott{background:#7c3aed}
+  .channel .chanline{color:#bdb0e8;font-size:.9rem;line-height:1.45;margin-bottom:11px}
+  .showchips{display:flex;flex-wrap:wrap;gap:7px}
+  .showchips span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);
+    border-radius:999px;padding:5px 11px;font-weight:700;font-size:.88rem;line-height:1.25}
+  .tvfoot{margin:16px 22px 22px;background:rgba(255,209,102,.13);border:1px dashed rgba(255,209,102,.55);
+    border-radius:14px;padding:13px 16px;line-height:1.5;color:#ffe9b8}
+  /* TV guide timeline */
+  .tvguide{display:grid;gap:0;max-width:760px;margin:0 auto}
+  .tvstop{display:grid;grid-template-columns:118px 1fr;gap:18px;padding:18px 4px;border-bottom:1px dashed var(--line)}
+  .tvstop:last-child{border-bottom:0}
+  .tvstop .yr{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:1.25rem;color:var(--pink);padding-top:2px}
+  .tvstop h3{font-size:1.12rem;margin-bottom:5px}
+  .tvstop p{color:var(--muted);line-height:1.55}
+  .tvstop p b{color:var(--ink)}
+  .sharebar{display:flex;flex-wrap:wrap;gap:11px;margin-top:16px}
+  .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 22px;min-height:48px;
+    font:inherit;font-weight:800;cursor:pointer;text-decoration:none;border:1.5px solid var(--line);
+    background:var(--card);color:var(--ink)}
+  .btn.wa{background:#1faa55;border-color:#1faa55;color:#fff}
+  .btn.grad{background:linear-gradient(92deg,var(--pink),var(--purple));border:0;color:#fff}
+  .btn:hover{filter:brightness(1.05)}
+  /* sections below */
+  section.block{position:relative;z-index:1;margin-top:54px}
+  section.block>h2{font-size:clamp(1.7rem,3.6vw,2.3rem);font-weight:800;text-align:center}
+  section.block>.intro{text-align:center;color:var(--muted);max-width:38rem;margin:10px auto 24px;line-height:1.55}
+  .keepsake{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+  .keepsake canvas{width:100%;height:auto;border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+  .styletoggle{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:14px 0}
+  .styletoggle button{font:inherit;font-weight:800;border-radius:16px;padding:14px 10px;cursor:pointer;min-height:56px;
+    border:2px solid var(--line);background:var(--card);color:var(--ink)}
+  .styletoggle button[aria-pressed="true"]{border-color:var(--pink);background:var(--chip)}
+  .keepsake textarea{width:100%;font:inherit;padding:12px 15px;border-radius:14px;border:1.5px solid var(--line);
+    background:var(--card2);color:var(--ink);min-height:74px;resize:vertical}
+  .keepsake label{display:block;font-weight:700;font-size:.86rem;margin:16px 0 7px;color:var(--muted)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .step .num{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;
+    font-family:"Baloo 2",sans-serif;font-weight:800;font-size:1.2rem;margin-bottom:12px;
+    background:linear-gradient(135deg,var(--pink),var(--orange))}
+  .step p{color:var(--muted);line-height:1.55;margin-top:6px}
+  /* trivia */
+  .quiz .q{font-family:"Baloo 2",sans-serif;font-size:1.22rem;font-weight:700;line-height:1.3}
+  .opts{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:16px}
+  .opts button{font:inherit;font-weight:700;text-align:left;padding:14px 16px;border-radius:15px;cursor:pointer;
+    border:1.5px solid var(--line);background:var(--card2);color:var(--ink);min-height:52px}
+  .opts button.right{border-color:var(--teal);background:rgba(13,148,136,.14)}
+  .opts button.wrong{border-color:var(--pink);background:rgba(233,30,127,.12)}
+  .quizmeta{display:flex;justify-content:space-between;color:var(--muted);font-weight:700;margin-bottom:12px}
+  details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin-bottom:11px}
+  summary{font-weight:800;cursor:pointer;font-family:"Baloo 2",sans-serif;font-size:1.05rem;padding:4px 0}
+  details p{color:var(--muted);line-height:1.55;margin-top:8px}
+  footer{position:relative;z-index:1;text-align:center;color:var(--muted);margin-top:56px;line-height:1.6;font-size:.92rem}
+  .toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    transform:translate(-50%,80px);background:var(--ink);color:var(--bg1);padding:12px 22px;border-radius:999px;
+    font-weight:700;transition:transform .3s ease;z-index:50;box-shadow:var(--shadow)}
+  .toast.show{transform:translate(-50%,0)}
+  @media (max-width:860px){
+    .hero{grid-template-columns:1fr;padding-top:34px;gap:26px}
+    .grid,.grid.two,.steps,.keepsake,.channels{grid-template-columns:1fr}
+    .tvstop{grid-template-columns:1fr;gap:4px}
+    .opts{grid-template-columns:1fr}
+    .banner{padding:24px}
+  }
+  @media print{
+    .picker,.tryrow,.sharebar,section.block,footer,.confetti{display:none!important}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+  <header class="hero">
+    <div>
+      <span class="kicker">🎈 Made for India · जन्मदिन की कहानी</span>
+      <h1>Unlock your<br><span class="grad">Birthday Kahani!</span></h1>
+      <p class="lede">What was India like the day you were born? Your <b>rashi &amp; nakshatra</b>, the
+        <b>Bollywood film</b> everyone was humming, what <b>petrol and gold</b> cost in rupees,
+        who was PM, which famous Indians share your birthday — and the
+        <b>Cartoon Network–Pogo line-up</b> that raised you.</p>
+      <div class="tryrow">
+        <span>Try one:</span>
+        <button class="chip" data-try="15|8|1995">15 Aug 1995</button>
+        <button class="chip" data-try="2|10|1969">2 Oct 1969</button>
+        <button class="chip" data-try="24|4|1973">24 Apr 1973</button>
+        <button class="chip" data-try="1|1|2000">1 Jan 2000</button>
+      </div>
+    </div>
+
+    <form class="picker" id="picker">
+      <h2>🎂 Enter your birthdate</h2>
+      <label for="name">Your name <span style="font-weight:500">(optional, for the keepsake)</span></label>
+      <input type="text" id="name" placeholder="e.g. Vrushali" autocomplete="name" maxlength="40">
+      <label id="datelabel">Date of birth (DD / MM / YYYY)</label>
+      <div class="daterow" role="group" aria-labelledby="datelabel">
+        <div><select id="day" aria-label="Day"></select><small>DAY</small></div>
+        <div><select id="month" aria-label="Month"></select><small>MONTH</small></div>
+        <div><select id="year" aria-label="Year"></select><small>YEAR</small></div>
+      </div>
+      <div class="err" id="err" role="alert"></div>
+      <button class="unlock" type="submit">✨ Unlock my Birthday Kahani</button>
+      <p class="fineprint">Free report · No sign-up · Nothing is saved or sent anywhere</p>
+    </form>
+  </header>
+
+  <main id="report" aria-live="polite"></main>
+
+  <section class="block" id="keepsake-block">
+    <h2>Turn it into a keepsake 🗞️</h2>
+    <p class="intro">A personalised birthday front page — <b>Gulabi Modern</b> or the sepia
+      <b>Vintage Akhbaar</b>. Add a message, download the image, and send it on WhatsApp.</p>
+    <div class="keepsake">
+      <canvas id="keepsakeCanvas" width="1080" height="1350" aria-label="Preview of your birthday keepsake card"></canvas>
+      <div class="card">
+        <h3><span class="ico">🎨</span> Design your front page</h3>
+        <div class="styletoggle">
+          <button type="button" id="styleGulabi" aria-pressed="true">🌸 Gulabi Modern</button>
+          <button type="button" id="styleAkhbaar" aria-pressed="false">📰 Vintage Akhbaar</button>
+        </div>
+        <label for="kname">Name on the front page</label>
+        <input type="text" id="kname" placeholder="Whose birthday is it?" maxlength="40"
+          style="width:100%;font:inherit;padding:12px 15px;border-radius:14px;border:1.5px solid var(--line);background:var(--card2);color:var(--ink);min-height:50px">
+        <label for="kmsg">Your message</label>
+        <textarea id="kmsg" maxlength="140" placeholder="Janamdin mubarak! Wishing you chai, cake and zero Monday blues…"></textarea>
+        <div class="sharebar">
+          <button class="btn grad" type="button" id="downloadBtn">⬇️ Download image</button>
+          <a class="btn wa" id="waKeepsake" href="#" target="_blank" rel="noopener">💬 WhatsApp it</a>
+        </div>
+        <p class="note">Tip: unlock a birthday report above first — the keepsake fills in with that
+          date's rashi, film, song and prices. Until then it shows a sample.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Bachpan ka TV guide 📺</h2>
+    <p class="intro">School se aate hi bag phenka, uniform mein hi TV on. Unlock a birthday above
+      and the report works out which of these line-ups was <em>yours</em> — remote ke liye ladai included.</p>
+    <div class="tvguide">
+      <div class="tvstop"><div class="yr">Pehle</div><div>
+        <h3><span class="chanbadge dd">DOORDARSHAN</span> Sunday-morning bachpan</h3>
+        <p>One channel, fixed timings, poora mohalla. <b>The Jungle Book</b> and Mowgli, <b>DuckTales</b>,
+          <b>TaleSpin</b>, <b>He-Man</b>, <b>Shaktimaan</b> — and Ramayan–Mahabharat Sundays when the streets went quiet.</p></div></div>
+      <div class="tvstop"><div class="yr">1995</div><div>
+        <h3><span class="chanbadge cn">CARTOON NETWORK</span> India's first kids' channel</h3>
+        <p>Cartoon Network landed on 1 May 1995, at first sharing the day with old movies. Then came the
+          Hindi dubs and the golden line-up: <b>Tom and Jerry</b>, <b>Scooby-Doo</b>, <b>SWAT Kats</b>,
+          <b>Dexter's Laboratory</b>, <b>The Powerpuff Girls</b>, <b>Johnny Bravo</b>, <b>Courage</b>,
+          <b>Samurai Jack</b> — and Toonami evenings with <b>Dragon Ball Z</b>, <b>Pokémon</b> and <b>Beyblade</b>.</p></div></div>
+      <div class="tvstop"><div class="yr">2004</div><div>
+        <h3><span class="chanbadge pogo">POGO</span> <span class="chanbadge hungama">HUNGAMA</span> The great channel war</h3>
+        <p>Pogo arrived on 1 January 2004, Hungama the same year, and suddenly the remote had options.
+          Pogo meant <b>Takeshi's Castle</b> with Jaaved Jaaferi's Hindi commentary, <b>Mr Bean</b>,
+          <b>Oswald</b>, <b>Noddy</b>, <b>Bob the Builder</b> and <b>M.A.D.</b> Hungama meant
+          <b>Doraemon</b>, <b>Shin Chan</b> and <b>Kiteretsu</b> — homework could wait, obviously.</p></div></div>
+      <div class="tvstop"><div class="yr">2008 →</div><div>
+        <h3><span class="chanbadge pogo">POGO</span> <span class="chanbadge nick">NICK</span> Desi toons take over</h3>
+        <p><b>Chhota Bheem</b> premiered on Pogo in 2008 and Dholakpur became a household address.
+          <b>Ben 10</b> ruled Cartoon Network, <b>Motu Patlu</b> and <b>Oggy</b> joined the fight,
+          and a new generation grew up quoting shows their older cousins had already claimed as nostalgia.</p></div></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Daily birthday trivia 🏏</h2>
+    <p class="intro">Five India-flavoured questions, fresh every day. No pressure — chai break rules apply.</p>
+    <div class="card quiz" id="quiz"></div>
+  </section>
+
+  <section class="block">
+    <h2>How it works</h2>
+    <p class="intro">Three steps, thirty seconds, one very smug birthday person.</p>
+    <div class="steps">
+      <div class="card step"><div class="num">1</div><h3>Pick the birthdate</h3>
+        <p>Day, month, year — Indian order, the way it is written on every form from school admission to Aadhaar.</p></div>
+      <div class="card step"><div class="num">2</div><h3>Get the kahani</h3>
+        <p>Rashi, nakshatra, the year's big film and song, rupee prices, your Cartoon Network–Pogo line-up and famous birthday twins.</p></div>
+      <div class="card step"><div class="num">3</div><h3>Share the maza</h3>
+        <p>Send the summary on WhatsApp or download the birthday akhbaar front page for the family group.</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Sawaal-jawaab</h2>
+    <p class="intro">The questions everyone asks, answered straight.</p>
+    <details><summary>Is this free? Do I need to sign up?</summary>
+      <p>Completely free, no sign-up, and nothing you type leaves your phone — the whole report is
+      worked out right here in your browser.</p></details>
+    <details><summary>How accurate are the rashi and nakshatra?</summary>
+      <p>They are worked out from the Moon's approximate position on your birthdate (sidereal,
+      Lahiri-style ayanamsa), so they are right for most people. A proper janam kundli also needs
+      your exact birth time and place — if you were born near a rashi boundary, treat this as a
+      fun estimate and check with your family panditji.</p></details>
+    <details><summary>Where do the prices come from?</summary>
+      <p>Petrol (Delhi) and gold (per 10 grams) are anchored to published historical series and
+      interpolated between known years; movie tickets and chai are rough metro averages. Prices
+      always varied by city — that is half the nostalgia argument at the dinner table.</p></details>
+    <details><summary>Why is there no famous Indian on my date?</summary>
+      <p>Our birthday-twin list is hand-picked and still growing. If your date is missing, the
+      report shows famous Indians from your birth year instead — you are in good company either way.</p></details>
+    <details><summary>Can I make one for my parents or grandparents?</summary>
+      <p>Please do — dates go back to 1947. The Vintage Akhbaar keepsake was made exactly for
+      milestone birthdays and family WhatsApp groups.</p></details>
+  </section>
+
+  <footer>
+    <p>🎈 Birthday Kahani — an Indian take on the birthday-report idea.<br>
+    Prices and prices-then are approximate historical references, not financial advice.
+    Astrology here is for maza, not muhurat.</p>
+  </footer>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+"use strict";
+/* ---------- data: India by year [big film, song everyone hummed, headline] ---------- */
+var YEARS = {
+1947:["Jugnu","Yahan Badla Wafa Ka","India becomes independent — 15 August, a new nation is born"],
+1948:["Shaheed","Watan Ki Raah Mein","Mahatma Gandhi is assassinated; the nation mourns"],
+1949:["Barsaat","Hawa Mein Udta Jaye","India adopts its Constitution on 26 November"],
+1950:["Samadhi","Gore Gore O Banke Chhore","India becomes a Republic — the Constitution comes into force on 26 January"],
+1951:["Awaara","Awaara Hoon","First Asian Games in New Delhi; India's first general election begins"],
+1952:["Baiju Bawra","Tu Ganga Ki Mauj","India elects its first Lok Sabha; Nehru leads the government"],
+1953:["Anarkali","Yeh Zindagi Usi Ki Hai","Everest is summited for the first time — Hillary and Tenzing Norgay"],
+1954:["Nagin","Man Dole Mera Tan Dole","The Bharat Ratna, India's highest civilian honour, is instituted"],
+1955:["Shree 420","Mera Joota Hai Japani","The Bandung Conference — India champions Panchsheel and non-alignment"],
+1956:["C.I.D.","Ae Dil Hai Mushkil","States are reorganised along linguistic lines"],
+1957:["Mother India","Duniya Mein Hum Aaye Hain","Decimal coinage arrives — the naya paisa replaces annas"],
+1958:["Madhumati","Aaja Re Pardesi","India's film songs rule the radio; Vividh Bharati is the nation's jukebox"],
+1959:["Anari","Kisi Ki Muskurahaton Pe","Doordarshan begins experimental telecasts in Delhi"],
+1960:["Mughal-e-Azam","Pyar Kiya To Darna Kya","Maharashtra and Gujarat are formed; Indus Waters Treaty signed"],
+1961:["Ganga Jamuna","Nain Lad Jaihe","Goa is liberated from Portuguese rule"],
+1962:["Sahib Bibi Aur Ghulam","Na Jao Saiyan","The India–China war shakes the young nation"],
+1963:["Gumrah","Chalo Ek Baar Phir Se","The Bhakra dam is dedicated to the nation"],
+1964:["Sangam","Dost Dost Na Raha","Nehru passes away; Lal Bahadur Shastri becomes PM"],
+1965:["Guide","Aaj Phir Jeene Ki Tamanna Hai","India–Pakistan war; Shastri coins 'Jai Jawan, Jai Kisan'"],
+1966:["Teesri Manzil","O Haseena Zulfon Wali","Indira Gandhi becomes Prime Minister"],
+1967:["Upkar","Mere Desh Ki Dharti","The Green Revolution begins to transform Indian farms"],
+1968:["Padosan","Mere Samne Wali Khidki Mein","Binaca Geetmala on radio is appointment listening every Wednesday"],
+1969:["Aradhana","Mere Sapno Ki Rani","ISRO is founded; major banks are nationalised"],
+1970:["Johny Mera Naam","Pal Bhar Ke Liye","Operation Flood begins — the White Revolution in milk"],
+1971:["Anand","Kahin Door Jab Din Dhal Jaye","Bangladesh Liberation War — Bangladesh is born"],
+1972:["Pakeezah","Inhin Logon Ne","Shimla Agreement signed; the six-digit PIN code is introduced"],
+1973:["Bobby","Hum Tum Ek Kamre Mein","Project Tiger is launched to save the Bengal tiger"],
+1974:["Roti Kapda Aur Makaan","Mehngai Maar Gayi","Pokhran-I: India's first nuclear test, 'Smiling Buddha'"],
+1975:["Sholay","Yeh Dosti","Emergency is declared; India wins the Hockey World Cup; Aryabhata satellite launched"],
+1976:["Kabhi Kabhie","Kabhi Kabhie Mere Dil Mein","India joins the satellite-TV experiment era with SITE beaming to villages"],
+1977:["Amar Akbar Anthony","My Name Is Anthony Gonsalves","Emergency ends; the Janata Party wins the election"],
+1978:["Don","Khaike Paan Banaraswala","India's first test-tube baby is born in Kolkata"],
+1979:["Gol Maal","Aanewala Pal","Morarji Desai resigns; Charan Singh becomes PM"],
+1980:["Karz","Om Shanti Om","Indira Gandhi returns as PM; India wins Olympic hockey gold in Moscow"],
+1981:["Ek Duuje Ke Liye","Tere Mere Beech Mein","India launches the APPLE experimental satellite"],
+1982:["Disco Dancer","I Am a Disco Dancer","Asian Games in Delhi; colour TV and national Doordarshan telecast begin"],
+1983:["Masoom","Tujhse Naraz Nahin Zindagi","India wins the Cricket World Cup at Lord's — Kapil's Devils!"],
+1984:["Sharaabi","Inteha Ho Gayi","Indira Gandhi is assassinated; Rajiv Gandhi becomes PM; Bhopal gas tragedy"],
+1985:["Ram Teri Ganga Maili","Sun Sahiba Sun","Rajiv Gandhi's computer push begins modernising India"],
+1986:["Karma","Dil Diya Hai Jaan Bhi Denge","Doordarshan's Hum Log era — TV serials become family ritual"],
+1987:["Mr. India","Hawa Hawai","Cricket World Cup comes to India; the Bofors scandal breaks"],
+1988:["Qayamat Se Qayamat Tak","Papa Kehte Hain","India tests the Prithvi missile; Agni follows"],
+1989:["Maine Pyar Kiya","Dil Deewana","Sachin Tendulkar debuts for India at 16; V. P. Singh becomes PM"],
+1990:["Dil","Mujhe Neend Na Aaye","Mandal Commission protests; the Rath Yatra crosses India"],
+1991:["Saajan","Mera Dil Bhi Kitna Pagal Hai","Economic liberalisation begins; Rajiv Gandhi is assassinated; Narasimha Rao is PM"],
+1992:["Jo Jeeta Wohi Sikandar","Pehla Nasha","Babri Masjid is demolished; the Harshad Mehta scam rocks Dalal Street"],
+1993:["Khal Nayak","Choli Ke Peeche","Bombay bomb blasts; India opens up to satellite TV and private airlines"],
+1994:["Hum Aapke Hain Koun..!","Didi Tera Devar Deewana","Sushmita Sen is Miss Universe, Aishwarya Rai Miss World"],
+1995:["Dilwale Dulhania Le Jayenge","Tujhe Dekha To","The internet arrives in India via VSNL; DDLJ begins its record run"],
+1996:["Raja Hindustani","Pardesi Pardesi","Cricket World Cup in India; a United Front government takes charge"],
+1997:["Dil To Pagal Hai","Bholi Si Surat","India turns 50; Arundhati Roy wins the Booker Prize"],
+1998:["Kuch Kuch Hota Hai","Kuch Kuch Hota Hai","Pokhran-II nuclear tests; Atal Bihari Vajpayee becomes PM"],
+1999:["Hum Dil De Chuke Sanam","Tadap Tadap","The Kargil war — India reclaims the heights"],
+2000:["Kaho Naa… Pyaar Hai","Ek Pal Ka Jeena","Kaun Banega Crorepati debuts; Chhattisgarh, Uttarakhand and Jharkhand are formed"],
+2001:["Lagaan","Radha Kaise Na Jale","Gujarat earthquake; Parliament is attacked; Lagaan goes to the Oscars"],
+2002:["Devdas","Dola Re Dola","Dr A. P. J. Abdul Kalam becomes President"],
+2003:["Koi… Mil Gaya","Idhar Chala Main Udhar Chala","India reaches the Cricket World Cup final in South Africa"],
+2004:["Veer-Zaara","Tere Liye","Manmohan Singh becomes PM; the Indian Ocean tsunami hits the coast"],
+2005:["Bunty Aur Babli","Kajra Re","26 July Mumbai floods; the Right to Information Act becomes law"],
+2006:["Rang De Basanti","Roobaroo","Sensex crosses 10,000 for the first time"],
+2007:["Chak De! India","Chak De India","India wins the inaugural T20 World Cup in South Africa"],
+2008:["Jaane Tu… Ya Jaane Na","Pappu Can't Dance","The IPL begins; Chandrayaan-1 heads to the Moon; 26/11 Mumbai attacks"],
+2009:["3 Idiots","All Is Well","UPA returns to power; the Aadhaar project is launched"],
+2010:["Dabangg","Munni Badnaam Hui","Commonwealth Games in Delhi; petrol prices are deregulated"],
+2011:["Zindagi Na Milegi Dobara","Señorita","India wins the Cricket World Cup after 28 years — Dhoni finishes it with a six!"],
+2012:["Barfi!","Main Kya Karoon","India's Mars mission is approved; the nation debates and marches"],
+2013:["Yeh Jawaani Hai Deewani","Badtameez Dil","Mangalyaan launches for Mars; Sachin Tendulkar retires"],
+2014:["PK","Char Kadam","Narendra Modi becomes PM; Mangalyaan reaches Mars on the first attempt"],
+2015:["Bajrangi Bhaijaan","Selfie Le Le Re","Digital India launches; Chennai faces devastating floods"],
+2016:["Dangal","Haanikaarak Bapu","Demonetisation; Jio's launch makes mobile data dirt cheap"],
+2017:["Secret Superstar","Main Kaun Hoon","GST unifies India's taxes; women's cricket team reaches the World Cup final"],
+2018:["Andhadhun","Naina Da Kya Kasoor","India becomes the world's fastest-growing major economy"],
+2019:["Gully Boy","Apna Time Aayega","Modi is re-elected; Article 370 is revoked; Chandrayaan-2 launches"],
+2020:["Dil Bechara","Shayad","COVID-19 lockdown; the IPL is played in the UAE; classes move online"],
+2021:["Shershaah","Raataan Lambiyan","Neeraj Chopra wins Olympic javelin gold; the second COVID wave hits hard"],
+2022:["RRR","Naatu Naatu","India at 75; 5G launches; 'Naatu Naatu' dances toward an Oscar"],
+2023:["Jawan","Chaleya","Chandrayaan-3 lands near the Moon's south pole; G20 summit in Delhi"],
+2024:["Stree 2","Aaj Ki Raat","India wins the T20 World Cup; Modi begins a third term"],
+2025:["Saiyaara","Saiyaara","India wins the Champions Trophy, beating New Zealand in the final"],
+2026:["Yet to be written","Your year's anthem is loading…","A brand-new Indian, and the story is just beginning"]
+};
+/* PM by [fromYear, name] */
+var PMS = [[1947,"Jawaharlal Nehru"],[1964,"Lal Bahadur Shastri"],[1966,"Indira Gandhi"],
+[1977,"Morarji Desai"],[1979,"Charan Singh"],[1980,"Indira Gandhi"],[1984,"Rajiv Gandhi"],
+[1989,"V. P. Singh"],[1990,"Chandra Shekhar"],[1991,"P. V. Narasimha Rao"],[1996,"H. D. Deve Gowda / I. K. Gujral"],
+[1998,"Atal Bihari Vajpayee"],[2004,"Manmohan Singh"],[2014,"Narendra Modi"]];
+/* price anchors [year, value] — petrol Delhi ₹/litre, gold ₹/10g, USD/INR, movie ticket ₹, cutting chai ₹ */
+var PRICES = {
+  petrol:[[1947,.26],[1970,.9],[1984,6.12],[1989,8.5],[1990,10.5],[1996,21.13],[2000,27],[2005,43.5],[2010,51.4],[2013,72],[2020,80],[2026,102]],
+  gold:[[1950,99],[1960,111],[1970,184],[1975,540],[1980,1330],[1985,2130],[1990,3200],[2000,4400],[2005,7000],[2010,18500],[2020,48651],[2024,74100],[2026,130000]],
+  usd:[[1947,3.3],[1970,7.5],[1980,7.89],[1985,12.33],[1990,17.49],[1995,32],[2000,45],[2010,45.7],[2020,74],[2026,90]],
+  ticket:[[1950,.5],[1970,1.5],[1980,5],[1990,15],[2000,50],[2010,150],[2020,250],[2026,300]],
+  chai:[[1950,.06],[1970,.15],[1980,.5],[1990,1.5],[2000,4],[2010,8],[2020,15],[2026,20]]
+};
+/* famous Indians by MM-DD: [name, birth year, known for] */
+var FAMOUS = {
+"01-01":[["Vidya Balan",1978,"actor"]],
+"01-05":[["Deepika Padukone",1986,"actor"]],
+"01-06":[["A. R. Rahman",1967,"composer"],["Kapil Dev",1959,"cricket captain"]],
+"01-07":[["Bipasha Basu",1979,"actor"]],
+"01-09":[["Farhan Akhtar",1974,"filmmaker & actor"]],
+"01-10":[["Hrithik Roshan",1974,"actor"],["K. J. Yesudas",1940,"singer"]],
+"01-11":[["Rahul Dravid",1973,"cricketer, 'The Wall'"]],
+"01-12":[["Swami Vivekananda",1863,"philosopher — National Youth Day"],["Priyanka Gandhi Vadra",1972,"politician"]],
+"01-13":[["Rakesh Sharma",1949,"first Indian in space"]],
+"01-16":[["Kabir Bedi",1946,"actor"]],
+"01-17":[["Javed Akhtar",1945,"poet & lyricist"]],
+"01-21":[["Sushant Singh Rajput",1986,"actor"]],
+"01-23":[["Netaji Subhas Chandra Bose",1897,"freedom fighter"]],
+"01-31":[["Preity Zinta",1975,"actor"]],
+"02-01":[["Jackie Shroff",1957,"actor, 'Bhidu'"]],
+"02-05":[["Abhishek Bachchan",1976,"actor"]],
+"02-08":[["Jagjit Singh",1941,"ghazal maestro"]],
+"02-13":[["Sarojini Naidu",1879,"poet, 'Nightingale of India'"]],
+"02-14":[["Madhubala",1933,"actor"]],
+"02-19":[["Chhatrapati Shivaji Maharaj",1630,"founder of the Maratha Empire"]],
+"02-24":[["Sanjay Leela Bhansali",1963,"filmmaker"]],
+"02-25":[["Shahid Kapoor",1981,"actor"]],
+"02-29":[["Morarji Desai",1896,"former Prime Minister"]],
+"03-03":[["Shankar Mahadevan",1967,"singer-composer"]],
+"03-07":[["Anupam Kher",1955,"actor"]],
+"03-09":[["Shashi Tharoor",1956,"author & MP"],["Zakir Hussain",1951,"tabla maestro"]],
+"03-12":[["Shreya Ghoshal",1984,"singer"]],
+"03-14":[["Aamir Khan",1965,"actor, 'Mr Perfectionist'"]],
+"03-15":[["Alia Bhatt",1993,"actor"]],
+"03-17":[["Saina Nehwal",1990,"badminton champion"],["Kalpana Chawla",1962,"astronaut"]],
+"03-21":[["Rani Mukerji",1978,"actor"]],
+"03-23":[["Kangana Ranaut",1987,"actor"],["Ram Manohar Lohia",1910,"socialist leader"]],
+"03-31":[["Sheila Dikshit",1938,"former Delhi CM"]],
+"04-02":[["Ajay Devgn",1969,"actor"],["Kapil Sharma",1981,"comedian"]],
+"04-07":[["Jeetendra",1942,"actor"],["Pandit Ravi Shankar",1920,"sitar maestro"]],
+"04-08":[["Allu Arjun",1982,"actor"]],
+"04-09":[["Jaya Bachchan",1948,"actor & MP"]],
+"04-14":[["Dr B. R. Ambedkar",1891,"architect of the Constitution"]],
+"04-19":[["Mukesh Ambani",1957,"businessman"]],
+"04-24":[["Sachin Tendulkar",1973,"cricketer, 'God of Cricket'"],["Varun Dhawan",1987,"actor"]],
+"04-25":[["Arijit Singh",1987,"singer"]],
+"04-30":[["Rohit Sharma",1987,"cricket captain, 'Hitman'"]],
+"05-01":[["Anushka Sharma",1988,"actor"]],
+"05-02":[["Satyajit Ray",1921,"filmmaker"]],
+"05-07":[["Rabindranath Tagore",1861,"poet, Nobel laureate"]],
+"05-15":[["Madhuri Dixit",1967,"actor"]],
+"05-16":[["Vicky Kaushal",1988,"actor"]],
+"05-19":[["Ruskin Bond",1934,"author"],["Girish Karnad",1938,"playwright & actor"]],
+"05-20":[["N. T. Rama Rao",1923,"actor & former Andhra CM"]],
+"05-21":[["Mohanlal",1960,"actor"]],
+"05-25":[["Karan Johar",1972,"filmmaker"]],
+"05-27":[["Ravi Shastri",1962,"cricketer & commentator"]],
+"06-01":[["Nargis",1929,"actor"]],
+"06-02":[["Mani Ratnam",1956,"filmmaker"],["Sonakshi Sinha",1987,"actor"]],
+"06-04":[["S. P. Balasubrahmanyam",1946,"singer"]],
+"06-06":[["Sunil Dutt",1929,"actor & politician"]],
+"06-08":[["Dimple Kapadia",1957,"actor"],["Shilpa Shetty",1975,"actor"]],
+"06-09":[["Sonam Kapoor",1985,"actor"]],
+"06-14":[["Kiran Bedi",1949,"first woman IPS officer"]],
+"06-15":[["Lakshmi Mittal",1950,"steel magnate"]],
+"06-16":[["Mithun Chakraborty",1950,"actor, 'Disco Dancer'"]],
+"06-19":[["Rahul Gandhi",1970,"politician"]],
+"06-22":[["Amrish Puri",1932,"actor, 'Mogambo'"],["Vijay",1974,"actor, 'Thalapathy'"]],
+"06-25":[["Karisma Kapoor",1974,"actor"]],
+"06-27":[["R. D. Burman",1939,"composer, 'Pancham'"]],
+"06-28":[["P. V. Narasimha Rao",1921,"former Prime Minister"]],
+"07-06":[["Ranveer Singh",1985,"actor"],["the 14th Dalai Lama",1935,"spiritual leader"]],
+"07-07":[["M. S. Dhoni",1981,"cricket captain, 'Captain Cool'"]],
+"07-08":[["Sourav Ganguly",1972,"cricket captain, 'Dada'"],["Neetu Kapoor",1958,"actor"]],
+"07-09":[["Guru Dutt",1925,"filmmaker & actor"]],
+"07-10":[["Sunil Gavaskar",1949,"cricketer, 'Little Master'"]],
+"07-16":[["Katrina Kaif",1983,"actor"]],
+"07-18":[["Priyanka Chopra Jonas",1982,"actor"]],
+"07-20":[["Naseeruddin Shah",1950,"actor"]],
+"07-23":[["Suriya",1975,"actor"],["Himesh Reshammiya",1973,"singer-composer"]],
+"07-24":[["Manoj Kumar",1937,"actor, 'Bharat Kumar'"]],
+"07-27":[["Kriti Sanon",1990,"actor"]],
+"07-28":[["Dhanush",1983,"actor"]],
+"07-29":[["Sanjay Dutt",1959,"actor, 'Sanju Baba'"]],
+"07-30":[["Sonu Sood",1973,"actor"]],
+"07-31":[["Mumtaz",1947,"actor"]],
+"08-04":[["Kishore Kumar",1929,"singer-actor"]],
+"08-05":[["Kajol",1974,"actor"]],
+"08-09":[["Mahesh Babu",1975,"actor"]],
+"08-11":[["Suniel Shetty",1961,"actor, 'Anna'"]],
+"08-12":[["Vikram Sarabhai",1919,"father of India's space programme"]],
+"08-13":[["Sridevi",1963,"actor"]],
+"08-16":[["Saif Ali Khan",1970,"actor"]],
+"08-18":[["Gulzar",1934,"poet & filmmaker"]],
+"08-20":[["Rajiv Gandhi",1944,"former Prime Minister"],["N. R. Narayana Murthy",1946,"Infosys co-founder"]],
+"08-22":[["Chiranjeevi",1955,"actor, 'Megastar'"]],
+"08-26":[["Mother Teresa",1910,"saint & humanitarian"]],
+"08-29":[["Major Dhyan Chand",1905,"hockey wizard — National Sports Day"]],
+"08-31":[["Rituparno Ghosh",1963,"filmmaker"]],
+"09-04":[["Rishi Kapoor",1952,"actor"]],
+"09-05":[["Dr Sarvepalli Radhakrishnan",1888,"former President — Teachers' Day"]],
+"09-06":[["Rakesh Roshan",1949,"filmmaker"]],
+"09-07":[["Mammootty",1951,"actor"]],
+"09-08":[["Asha Bhosle",1933,"singer"]],
+"09-09":[["Akshay Kumar",1967,"actor, 'Khiladi'"]],
+"09-17":[["Narendra Modi",1950,"Prime Minister"],["Periyar E. V. Ramasamy",1879,"social reformer"]],
+"09-18":[["Shabana Azmi",1950,"actor"]],
+"09-20":[["Mahesh Bhatt",1948,"filmmaker"]],
+"09-21":[["Kareena Kapoor Khan",1980,"actor, 'Bebo'"]],
+"09-23":[["Prem Chopra",1935,"actor"]],
+"09-26":[["Dev Anand",1923,"actor, 'Evergreen'"],["Manmohan Singh",1932,"former Prime Minister"]],
+"09-27":[["Lata Mangeshkar",1929,"singer, 'Nightingale of India'"]],
+"09-28":[["Bhagat Singh",1907,"revolutionary"],["Ranbir Kapoor",1982,"actor"]],
+"10-02":[["Mahatma Gandhi",1869,"Father of the Nation"],["Lal Bahadur Shastri",1904,"former Prime Minister"]],
+"10-07":[["Zaheer Khan",1978,"fast bowler"]],
+"10-10":[["Rekha",1954,"actor"],["R. K. Narayan",1906,"author of Malgudi Days"]],
+"10-11":[["Amitabh Bachchan",1942,"actor, 'Big B'"]],
+"10-15":[["Dr A. P. J. Abdul Kalam",1931,"'Missile Man', former President"]],
+"10-16":[["Hema Malini",1948,"actor, 'Dream Girl'"]],
+"10-18":[["Om Puri",1950,"actor"]],
+"10-19":[["Sunny Deol",1956,"actor"]],
+"10-20":[["Virender Sehwag",1978,"cricketer, 'Viru'"]],
+"10-21":[["Shammi Kapoor",1931,"actor, 'Yahoo!'"]],
+"10-23":[["Prabhas",1979,"actor"]],
+"10-31":[["Sardar Vallabhbhai Patel",1875,"'Iron Man of India' — Ekta Diwas"]],
+"11-01":[["Aishwarya Rai Bachchan",1973,"actor, Miss World 1994"]],
+"11-02":[["Shah Rukh Khan",1965,"actor, 'King Khan'"]],
+"11-04":[["Tabu",1971,"actor"]],
+"11-05":[["Virat Kohli",1988,"cricketer, 'King Kohli'"]],
+"11-07":[["Kamal Haasan",1954,"actor"],["C. V. Raman",1888,"physicist, Nobel laureate"]],
+"11-11":[["Maulana Abul Kalam Azad",1888,"first Education Minister"]],
+"11-13":[["Juhi Chawla",1967,"actor"]],
+"11-14":[["Jawaharlal Nehru",1889,"first PM — Children's Day"]],
+"11-19":[["Indira Gandhi",1917,"former Prime Minister"],["Rani Lakshmibai",1828,"queen of Jhansi"],["Sushmita Sen",1975,"actor, Miss Universe 1994"]],
+"11-22":[["Saroj Khan",1948,"choreographer, 'Masterji'"]],
+"11-27":[["Bappi Lahiri",1952,"composer, 'Disco King'"]],
+"11-30":[["Jagdish Chandra Bose",1858,"scientist"]],
+"12-08":[["Dharmendra",1935,"actor, 'He-Man'"],["Sharmila Tagore",1944,"actor"]],
+"12-09":[["Sonia Gandhi",1946,"politician"]],
+"12-11":[["Dilip Kumar",1922,"actor, 'Tragedy King'"],["Pranab Mukherjee",1935,"former President"]],
+"12-12":[["Rajinikanth",1950,"actor, 'Thalaiva'"],["Yuvraj Singh",1981,"cricketer"]],
+"12-14":[["Raj Kapoor",1924,"actor-filmmaker, 'Showman'"]],
+"12-17":[["John Abraham",1972,"actor"]],
+"12-21":[["Govinda",1963,"actor, 'Hero No. 1'"]],
+"12-22":[["Srinivasa Ramanujan",1887,"mathematician — National Mathematics Day"]],
+"12-24":[["Mohammed Rafi",1924,"singer"],["Anil Kapoor",1956,"actor, 'Jhakaas'"]],
+"12-25":[["Atal Bihari Vajpayee",1924,"former Prime Minister"]],
+"12-27":[["Salman Khan",1965,"actor, 'Bhaijaan'"]],
+"12-28":[["Ratan Tata",1937,"industrialist"],["Dhirubhai Ambani",1932,"Reliance founder"]],
+"12-29":[["Rajesh Khanna",1942,"actor, first 'Superstar'"],["Twinkle Khanna",1974,"author & actor"]]
+};
+/* fixed-date Indian observances */
+var OBSERVANCES = {
+"01-01":"New Year's Day","01-12":"National Youth Day","01-26":"Republic Day 🇮🇳",
+"02-28":"National Science Day","04-14":"Ambedkar Jayanti","05-01":"Labour Day (and Maharashtra Day)",
+"06-21":"International Yoga Day","08-15":"Independence Day 🇮🇳","08-29":"National Sports Day",
+"09-05":"Teachers' Day","10-02":"Gandhi Jayanti","10-15":"World Students' Day (Dr Kalam's birthday)",
+"10-31":"Rashtriya Ekta Diwas","11-14":"Children's Day","11-26":"Constitution Day",
+"12-22":"National Mathematics Day","12-25":"Christmas Day"
+};
+</script>
+<script>
+"use strict";
+var $ = function(id){ return document.getElementById(id); };
+var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+var DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+var RASHI = [["Mesh","Aries ♈"],["Vrishabh","Taurus ♉"],["Mithun","Gemini ♊"],["Kark","Cancer ♋"],
+["Singh","Leo ♌"],["Kanya","Virgo ♍"],["Tula","Libra ♎"],["Vrishchik","Scorpio ♏"],
+["Dhanu","Sagittarius ♐"],["Makar","Capricorn ♑"],["Kumbh","Aquarius ♒"],["Meen","Pisces ♓"]];
+var NAKSHATRA = ["Ashwini","Bharani","Krittika","Rohini","Mrigashira","Ardra","Punarvasu","Pushya",
+"Ashlesha","Magha","Purva Phalguni","Uttara Phalguni","Hasta","Chitra","Swati","Vishakha",
+"Anuradha","Jyeshtha","Mula","Purva Ashadha","Uttara Ashadha","Shravana","Dhanishta",
+"Shatabhisha","Purva Bhadrapada","Uttara Bhadrapada","Revati"];
+var STONES = ["Garnet","Amethyst","Aquamarine","Diamond","Emerald","Pearl","Ruby","Peridot",
+"Sapphire","Opal","Topaz","Turquoise"];
+var FLOWERS = ["Carnation","Violet","Daffodil","Daisy","Lily of the Valley","Rose","Larkspur",
+"Gladiolus","Aster","Marigold","Chrysanthemum","Narcissus"];
+var CHINESE = ["Rat 🐀","Ox 🐂","Tiger 🐅","Rabbit 🐇","Dragon 🐉","Snake 🐍","Horse 🐎",
+"Goat 🐐","Monkey 🐒","Rooster 🐓","Dog 🐕","Pig 🐖"];
+var current = null; /* last report data, for keepsake + share */
+
+function fmtIN(n){ return Math.round(n).toLocaleString("en-IN"); }
+function pad(n){ return (n<10?"0":"")+n; }
+function money(v){
+  if (v < 1) return Math.round(v*100) + " paise";
+  if (v < 10) return "₹" + v.toFixed(2).replace(/0$/,"");
+  return "₹" + fmtIN(v);
+}
+function priceAt(anchors, year){
+  if (year <= anchors[0][0]) return anchors[0][1];
+  for (var i=1;i<anchors.length;i++){
+    if (year <= anchors[i][0]){
+      var a=anchors[i-1], b=anchors[i], t=(year-a[0])/(b[0]-a[0]);
+      return Math.exp(Math.log(a[1]) + t*(Math.log(b[1])-Math.log(a[1])));
+    }
+  }
+  return anchors[anchors.length-1][1];
+}
+function pmAt(year){
+  var name = PMS[0][1];
+  for (var i=0;i<PMS.length;i++) if (year >= PMS[i][0]) name = PMS[i][1];
+  return name;
+}
+function westernSign(d,m){
+  var cuts=[[19,"Capricorn ♑"],[18,"Aquarius ♒"],[20,"Pisces ♓"],[19,"Aries ♈"],[20,"Taurus ♉"],
+  [20,"Gemini ♊"],[22,"Cancer ♋"],[22,"Leo ♌"],[22,"Virgo ♍"],[22,"Libra ♎"],[21,"Scorpio ♏"],[21,"Sagittarius ♐"]];
+  var prev=["Sagittarius ♐","Capricorn ♑","Aquarius ♒","Pisces ♓","Aries ♈","Taurus ♉","Gemini ♊",
+  "Cancer ♋","Leo ♌","Virgo ♍","Libra ♎","Scorpio ♏"];
+  return d <= cuts[m][0] ? prev[m] : cuts[m][1];
+}
+/* Moon's sidereal longitude (low-precision astronomy, good to ~0.3°) */
+function moonSidereal(date){
+  var d = (date.getTime() - Date.UTC(2000,0,1,12)) / 86400000;
+  var rad = Math.PI/180;
+  var L = 218.316 + 13.176396*d;
+  var M = (134.963 + 13.064993*d) * rad;
+  var F = (93.272 + 13.229350*d) * rad;
+  var lon = L + 6.289*Math.sin(M) + 1.274*Math.sin(2*(L-297.850-12.190749*d)*rad - M)
+            + 0.658*Math.sin(2*(L-297.850-12.190749*d)*rad) - 0.186*Math.sin((357.529+0.985600*d)*rad)
+            - 0.114*Math.sin(2*F);
+  var ayanamsa = 23.85 + (date.getUTCFullYear()-2000)*0.0139;
+  var sid = (lon - ayanamsa) % 360;
+  return sid < 0 ? sid + 360 : sid;
+}
+function generation(y){
+  if (y < 1965) return ["New India generation","Born into a young republic finding its feet — radio, single screens and big dreams."];
+  if (y < 1980) return ["Radio & single-screen generation","Binaca Geetmala on Wednesdays, first-day-first-show queues, and letters that took a week."];
+  if (y < 1991) return ["Doordarshan generation","Sunday Ramayan, Chitrahaar, and the whole mohalla around one colour TV."];
+  if (y < 2000) return ["Cartoon Network generation","Dexter, Powerpuff Girls and Dragon Ball Z after school; PCO booths, cassette-to-CD, and India opening up."];
+  if (y < 2010) return ["Pogo–Hungama generation","Takeshi's Castle, Doraemon and Chhota Bheem on TV; Orkut scraps and Nokia torches after that."];
+  if (y < 2020) return ["Smartphone & UPI generation","Jio data, WhatsApp family groups, and paying the chaiwala by QR code."];
+  return ["Reels generation","Born into UPI-everywhere, OTT premieres and a phone in every pocket."];
+}
+function nostalgia(y){
+  if (y < 1960) return [["📻","Vividh Bharati and AIR on the valve radio"],["🎬","Single-screen cinemas, 3-hour films, interval samosas"],["🪙","Annas and paise; a rupee went a very long way"],["🚗","Ambassadors and Fiats ruled the roads"]];
+  if (y < 1970) return [["📻","Transistor radios and Binaca Geetmala countdowns"],["🎬","Eastmancolor films and hand-painted posters"],["🥤","Gold Spot and lemonade in returnable bottles"],["✉️","Inland letters and postcards — no STD booths yet"]];
+  if (y < 1980) return [["📺","Doordarshan evenings; TV shut by 10:30 pm"],["🎵","Cassette players and spooling tape with a pencil"],["🥤","Limca, Campa and Phantom sweet cigarettes"],["👖","Bell-bottoms, big collars, bigger hair"]];
+  if (y < 1990) return [["📺","Ramayan & Mahabharat Sundays, Chitrahaar Fridays"],["🛵","Bajaj Chetak waiting lists; Luna for the lucky"],["🍬","Phantom cigarettes, Big Babol, WWF trump cards"],["☎️","Landlines with a lock on the dial"]];
+  if (y < 2000) return [["📺","Cartoon Network arrives (1995) — Dexter, Powerpuff Girls, SWAT Kats"],["🦸","Shaktimaan Sundays and Dekh Bhai Dekh evenings"],["☎️","PCO booths and 'STD rates drop after 11 pm'"],["🍜","Maggi, Frooti and Rs 5 Dairy Milk"]];
+  if (y < 2010) return [["📺","Pogo & Hungama (2004) — Takeshi's Castle, Doraemon, Shin Chan"],["💻","Orkut scraps, cyber cafés, Yahoo Messenger buzz"],["📱","Nokia 1100 — torch, Snake, battery for a week"],["🏏","IPL summers and KBC evenings"]];
+  if (y < 2020) return [["📱","WhatsApp forwards from family groups"],["💸","UPI replaces cash; Jio makes data nearly free"],["🏏","IPL streaming on the phone, Fantasy leagues"],["🍔","Food-delivery apps and cafe selfies"]];
+  return [["🎬","Reels, OTT premieres, no waiting for Friday"],["💸","QR codes at every thela and temple"],["🏏","Cricket in 4K, memes before the replay ends"],["🤖","AI homework help and voice notes over calls"]];
+}
+/* The cartoon line-up of your bachpan, by birth year (i.e. what was on
+   when you were roughly 5–13). Channels: [badge class, channel, line, shows] */
+function cartoonEra(y){
+  if (y < 1965) return {
+    title:"Before cartoon channels existed",
+    intro:"No Cartoon Network, no Pogo — bachpan ran on <b>radio, comics and the Sunday film</b>. " +
+      "The cartoon channels arrived later, and the remote was promptly surrendered to children and grandchildren.",
+    channels:[
+      ["dd","RADIO & COMICS","Stories you pictured yourself",["Amar Chitra Katha","Chacha Chaudhary","Vividh Bharati","Sunday radio plays"]],
+      ["dd","DOORDARSHAN (LATER)","Watched with the next generation",["Ramayan","Mahabharat","The Jungle Book","Shaktimaan"]],
+      ["cn","CARTOON NETWORK","From 1995 — now the grandkids' channel",["Tom and Jerry","Scooby-Doo","The Flintstones"]]
+    ],
+    memory:"Remote rule of the house: whoever sat closest to the TV was the channel-changer. Human remote, full-time job."};
+  if (y < 1980) return {
+    title:"Doordarshan bachpan, cartoon channels later",
+    intro:"Your childhood TV had <b>one channel and fixed timings</b> — miss the slot, miss the show, no reruns, no mercy. " +
+      "Cartoon Network only reached India in 1995, by which time you were watching it over a younger cousin's shoulder.",
+    channels:[
+      ["dd","DOORDARSHAN","Sunday mornings were sacred",["He-Man","Spider-Man","Mickey & Donald","Vikram Betaal","Potli Baba Ki"]],
+      ["dd","DD EVENINGS","The whole family, one screen",["Chitrahaar","Hum Log","Buniyaad","Wagle Ki Duniya"]],
+      ["cn","CARTOON NETWORK","Arrived 1995 — the cousins' inheritance",["Tom and Jerry","Scooby-Doo","The Flintstones","Yogi Bear"]]
+    ],
+    memory:"Antenna ghumao, picture saaf karo — somebody always stood on the terrace shouting 'ab aaya? ab aaya?'"};
+  if (y < 1989) return {
+    title:"Doordarshan se Cartoon Network tak",
+    intro:"You started with <b>Doordarshan Sundays</b> and then, in 1995, <b>Cartoon Network</b> landed — " +
+      "India's first channel just for kids. Half your bachpan was appointment TV, the other half was channel-surfing heaven.",
+    channels:[
+      ["dd","DOORDARSHAN","The original Sunday line-up",["The Jungle Book","DuckTales","TaleSpin","Chip 'n Dale","Shaktimaan"]],
+      ["cn","CARTOON NETWORK","From 1 May 1995 — first sharing the day with old movies",["Tom and Jerry","Scooby-Doo","The Flintstones","SWAT Kats","The Mask","Captain Planet"]],
+      ["pogo","POGO (2004)","You were 'too old' — and watched anyway",["Takeshi's Castle","Mr Bean","Shaktimaan reruns"]]
+    ],
+    memory:"Hindi dubs from 1999 changed everything — Scooby-Doo in Hindi, and the whole gully quoting it next morning."};
+  if (y < 1996) return {
+    title:"Prime Cartoon Network generation",
+    intro:"School se aate hi bag phenka, uniform mein hi <b>Cartoon Network</b> on. This was the golden line-up — " +
+      "and when <b>Pogo</b> arrived in 2004, you pretended to be too old for it and watched Takeshi's Castle anyway.",
+    channels:[
+      ["cn","CARTOON NETWORK","The after-school religion",["Dexter's Laboratory","The Powerpuff Girls","Johnny Bravo","Courage the Cowardly Dog","Ed, Edd n Eddy","Samurai Jack","Tom and Jerry"]],
+      ["cn","TOONAMI EVENINGS","Anime enters the mohalla",["Dragon Ball Z","Pokémon","Beyblade","Batman: The Animated Series"]],
+      ["pogo","POGO + HUNGAMA","From 2004 — the guilty-pleasure years",["Takeshi's Castle","Mr Bean","Shin Chan","Doraemon"]]
+    ],
+    memory:"Jaaved Jaaferi's Takeshi's Castle commentary — 'General ke jaanbaaz' — is still quoted by people who now pay EMIs."};
+  if (y < 2003) return {
+    title:"Cartoon Network, Pogo aur Hungama — teeno!",
+    intro:"The full golden trio. <b>Cartoon Network</b> for the action, <b>Pogo</b> for Takeshi's Castle and Mr Bean, " +
+      "<b>Hungama</b> for Doraemon and Shin Chan. Homework was negotiated around all three.",
+    channels:[
+      ["cn","CARTOON NETWORK","Pokémon cards in the school bag",["Pokémon","Beyblade","Dragon Ball Z","Ben 10","Dexter's Laboratory","The Powerpuff Girls"]],
+      ["pogo","POGO","From 1 January 2004",["Takeshi's Castle","Mr Bean","Oswald","Noddy","Bob the Builder","M.A.D."]],
+      ["hungama","HUNGAMA","From 2004 — anime, Hindi-dubbed",["Doraemon","Shin Chan","Kiteretsu","Hagemaru"]]
+    ],
+    memory:"Beyblade battles in the school corridor, Pokémon cards traded like property papers, and 'ek last episode' that was never the last."};
+  if (y < 2010) return {
+    title:"Pogo, Hungama aur Chhota Bheem era",
+    intro:"<b>Chhota Bheem</b> premiered on Pogo in 2008 and Dholakpur moved into every home. " +
+      "Cartoon Network had Ben 10, Hungama had Doraemon, and the remote war was now a three-front battle.",
+    channels:[
+      ["pogo","POGO","Desi toons take the crown",["Chhota Bheem","Mr Bean","Takeshi's Castle","Mighty Raju"]],
+      ["hungama","HUNGAMA + NICK","The other two fronts",["Doraemon","Shin Chan","Oggy and the Cockroaches","Motu Patlu"]],
+      ["cn","CARTOON NETWORK","Still in the fight",["Ben 10","Roll No 21","Pokémon","Tom and Jerry"]]
+    ],
+    memory:"Ladoo kha ke Bheem banne ka confidence — and Doraemon's gadgets on every birthday wish-list."};
+  if (y < 2017) return {
+    title:"Reruns, YouTube aur remote ki aakhri ladai",
+    intro:"The channels were still on — <b>Pogo, Hungama, Nick, Cartoon Network</b> — but YouTube had entered the house. " +
+      "Same beloved shows, now also on a phone, paused whenever mummy called for dinner.",
+    channels:[
+      ["pogo","POGO","The rerun royalty",["Chhota Bheem","Mr Bean","Grizzy & the Lemmings"]],
+      ["hungama","HUNGAMA + NICK","Still going strong",["Doraemon","Shin Chan","Motu Patlu","Oggy and the Cockroaches"]],
+      ["ott","YOUTUBE / OTT","Cartoons on demand",["Nursery rhymes on loop","Unboxing videos","Whatever the algorithm said"]]
+    ],
+    memory:"'Phone side mein rakho, khana khao' — the new version of 'TV band karo, padhai karo'."};
+  return {
+    title:"Streaming bachpan",
+    intro:"Cartoons now live on <b>apps and YouTube</b>, not a channel number — but Pogo and Cartoon Network reruns " +
+      "still ambush this generation at nani's house, and Tom and Jerry needs no introduction in any decade.",
+    channels:[
+      ["ott","OTT + YOUTUBE","On demand, always",["Peppa Pig","Bluey","Cocomelon-style rhymes"]],
+      ["pogo","POGO","At nani's house",["Chhota Bheem","Mr Bean"]],
+      ["cn","CARTOON NETWORK","The eternal rerun",["Tom and Jerry","The Powerpuff Girls"]]
+    ],
+    memory:"No waiting for the show's timing — the show waits for you. Bachpan, buffering-free."};
+}
+function seasonOf(m){
+  if (m===11||m===0||m===1) return "the cool Indian winter — sweater weather in the north, pleasant in the south";
+  if (m>=2&&m<=4) return "peak Indian summer — mangoes on the way, fans on full speed";
+  if (m>=5&&m<=8) return "the monsoon — pakodas, chai and that first-rain mitti ki khushboo";
+  return "the festive post-monsoon season — Navratri, Dussehra and Diwali in the air";
+}
+function digitalRoot(str){ var s=0; for(var i=0;i<str.length;i++) s+=+str[i]; while(s>9){var t=0;String(s).split("").forEach(function(c){t+=+c});s=t;} return s; }
+
+function buildReport(name, day, month, year){
+  var birth = new Date(year, month, day);
+  var today = new Date(); today.setHours(0,0,0,0);
+  var days = Math.floor((today - birth)/86400000);
+  var age = today.getFullYear()-year;
+  var hadBday = (today.getMonth()>month) || (today.getMonth()===month && today.getDate()>=day);
+  if (!hadBday) age--;
+  var next = new Date(today.getFullYear(), month, day);
+  if (next < today) next = new Date(today.getFullYear()+1, month, day);
+  var toNext = Math.round((next-today)/86400000);
+  var turnsAge = next.getFullYear()-year;
+  var sid = moonSidereal(new Date(Date.UTC(year,month,day,6,30))); /* ~noon IST */
+  var rashi = RASHI[Math.floor(sid/30)];
+  var nak = NAKSHATRA[Math.floor(sid/(360/27))];
+  var yd = YEARS[year] || YEARS[2026];
+  var gen = generation(year);
+  var key = pad(month+1)+"-"+pad(day);
+  var famous = FAMOUS[key] || [];
+  var milestone = (Math.floor(days/1000)+1)*1000;
+  var milestoneDate = new Date(birth.getTime() + milestone*86400000);
+  var prices = {
+    petrol: priceAt(PRICES.petrol, year), gold: priceAt(PRICES.gold, year),
+    usd: priceAt(PRICES.usd, year), ticket: priceAt(PRICES.ticket, year),
+    chai: priceAt(PRICES.chai, year)
+  };
+  var nowYear = Math.min(today.getFullYear(), 2026);
+  var data = {
+    name:name, day:day, month:month, year:year, birth:birth, days:days, age:age,
+    weekday:DAYS[birth.getDay()], next:next, toNext:toNext, turnsAge:turnsAge,
+    rashi:rashi, nak:nak, film:yd[0], song:yd[1], headline:yd[2], pm:pmAt(year),
+    gen:gen, cartoon:cartoonEra(year), famous:famous, observance:OBSERVANCES[key]||null, prices:prices,
+    milestone:milestone, milestoneDate:milestoneDate,
+    sign:westernSign(day,month), stone:STONES[month], flower:FLOWERS[month],
+    chinese:CHINESE[((year-4)%12+12)%12],
+    lucky:digitalRoot(String(day)+String(month+1)+String(year)),
+    goldNow:priceAt(PRICES.gold, nowYear), petrolNow:priceAt(PRICES.petrol, nowYear)
+  };
+  current = data;
+  return data;
+}
+function dateStr(d){ return d.getDate()+" "+MONTHS[d.getMonth()]+" "+d.getFullYear(); }
+
+function renderReport(x){
+  var who = x.name ? x.name : "You";
+  var bornLine = x.weekday + ", " + x.day + " " + MONTHS[x.month] + " " + x.year;
+  var famousHtml;
+  if (x.famous.length){
+    famousHtml = '<ul class="clean famous">' + x.famous.map(function(f){
+      return "<li><span><b>"+f[0]+"</b> — "+f[2]+'</span><span class="yr">'+f[1]+"</span></li>";
+    }).join("") + "</ul>";
+  } else {
+    var sameYear = [];
+    Object.keys(FAMOUS).forEach(function(k){ FAMOUS[k].forEach(function(f){ if(f[1]===x.year) sameYear.push(f); }); });
+    famousHtml = '<p class="sub">No famous Indian in our list shares this exact date yet — ' +
+      (sameYear.length ? "but look who else arrived in "+x.year+":</p><ul class=\"clean famous\">" +
+        sameYear.slice(0,4).map(function(f){ return "<li><span><b>"+f[0]+"</b> — "+f[2]+"</span></li>"; }).join("") + "</ul>"
+        : "which makes the date exclusively yours. Very VIP.</p>");
+  }
+  var nost = nostalgia(x.year).map(function(n){
+    return "<li><span>"+n[0]+"&nbsp; "+n[1]+"</span></li>";
+  }).join("");
+  var tvHtml = '<div class="card tvcard" style="margin-top:16px">' +
+    '<div class="tvhead"><h3><span class="ico">📺</span> Bachpan ka TV — '+x.cartoon.title+'</h3>' +
+    '<p class="tvintro">'+x.cartoon.intro+'</p></div>' +
+    '<div class="channels">' + x.cartoon.channels.map(function(c){
+      return '<div class="channel"><span class="chanbadge '+c[0]+'">'+c[1]+'</span>' +
+        '<p class="chanline">'+c[2]+'</p><div class="showchips">' +
+        c[3].map(function(s){ return "<span>"+s+"</span>"; }).join("") + "</div></div>";
+    }).join("") + "</div>" +
+    '<p class="tvfoot">🎛️ '+x.cartoon.memory+'</p></div>';
+  var goldX = Math.max(1, Math.round(x.goldNow/x.prices.gold));
+  var html =
+  '<div class="banner"><span class="tag">🎉 '+x.gen[0]+'</span>' +
+    "<h2>"+(x.name ? x.name+" was" : "You were")+" born on "+bornLine+"</h2>" +
+    "<p>"+x.gen[1]+" "+(x.name?x.name+" is":"You are")+" <b>"+x.age+" years</b> young, " +
+    fmtIN(x.days)+" days into the story, born in "+seasonOf(x.month)+"." +
+    (x.observance ? " And yes — the birthday falls on <b>"+x.observance+"</b>." : "") + "</p></div>" +
+
+  '<div class="grid">' +
+    '<div class="card"><h3><span class="ico">🪔</span> Janam kundli corner</h3>' +
+      '<div class="big">'+x.rashi[0]+' rashi</div><p class="sub">'+x.rashi[1]+' · Moon in <b>'+x.nak+'</b> nakshatra</p>' +
+      '<div class="rows" style="margin-top:10px">' +
+      '<div class="row"><span class="k">Western sign</span><span class="v">'+x.sign+'</span></div>' +
+      '<div class="row"><span class="k">Birthstone</span><span class="v">'+x.stone+'</span></div>' +
+      '<div class="row"><span class="k">Birth flower</span><span class="v">'+x.flower+'</span></div>' +
+      '<div class="row"><span class="k">Lucky number</span><span class="v">'+x.lucky+'</span></div>' +
+      '<div class="row"><span class="k">Chinese zodiac</span><span class="v">Year of the '+x.chinese+'</span></div></div>' +
+      '<p class="note">Rashi &amp; nakshatra from the Moon\'s approximate sidereal position that day — a proper kundli needs birth time &amp; place.</p></div>' +
+
+    '<div class="card"><h3><span class="ico">🇮🇳</span> India in '+x.year+'</h3>' +
+      '<div class="rows">' +
+      '<div class="row"><span class="k">Prime Minister</span><span class="v">'+x.pm+'</span></div>' +
+      '<div class="row"><span class="k">Big screen</span><span class="v">'+x.film+'</span></div>' +
+      '<div class="row"><span class="k">Song on every radio</span><span class="v">“'+x.song+'”</span></div></div>' +
+      '<p class="sub" style="margin-top:12px"><b>The headline:</b> '+x.headline+'.</p></div>' +
+
+    '<div class="card"><h3><span class="ico">🎂</span> Birthday countdown</h3>' +
+      (x.toNext===0
+        ? '<div class="big">Aaj hi hai! 🎉</div><p class="sub">Happy birthday — turning '+x.turnsAge+' today. Cake first, everything else later.</p>'
+        : '<div class="big">'+x.toNext+' din baaki</div><p class="sub">Turning <b>'+x.turnsAge+'</b> on '+dateStr(x.next)+' ('+DAYS[x.next.getDay()]+'). Start dropping hints now.</p>') +
+      '<div class="rows" style="margin-top:10px">' +
+      '<div class="row"><span class="k">Days lived</span><span class="v">'+fmtIN(x.days)+'</span></div>' +
+      '<div class="row"><span class="k">Next round milestone</span><span class="v">'+fmtIN(x.milestone)+' days</span></div>' +
+      '<div class="row"><span class="k">…on</span><span class="v">'+dateStr(x.milestoneDate)+'</span></div></div></div>' +
+  "</div>" + tvHtml +
+
+  '<div class="grid two">' +
+    '<div class="card"><h3><span class="ico">💸</span> Rupee then vs now</h3><div class="pricegrid">' +
+      '<div class="price"><div class="amt">'+money(x.prices.petrol)+'</div><div class="what">Petrol, per litre (Delhi)</div><div class="then">now ~'+money(x.petrolNow)+'</div></div>' +
+      '<div class="price"><div class="amt">'+money(x.prices.gold)+'</div><div class="what">Gold, per 10 grams</div><div class="then">now ~'+money(x.goldNow)+' — '+goldX+'× more</div></div>' +
+      '<div class="price"><div class="amt">'+money(x.prices.ticket)+'</div><div class="what">Movie ticket</div><div class="then">single-screen to multiplex</div></div>' +
+      '<div class="price"><div class="amt">'+money(x.prices.chai)+'</div><div class="what">Cutting chai</div><div class="then">$1 = ₹'+x.prices.usd.toFixed(2)+' back then</div></div>' +
+      '</div><p class="note">Anchored to published historical series, interpolated between known years; tickets &amp; chai are rough metro averages. Your city will argue — that is the fun.</p></div>' +
+
+    '<div class="card"><h3><span class="ico">🌟</span> Famous birthday twins</h3>' + famousHtml +
+      '<p class="note">Indians who share '+(x.name?x.name+"\'s":"your")+' birthday, '+x.day+' '+MONTHS[x.month]+'.</p></div>' +
+  "</div>" +
+
+  '<div class="grid two">' +
+    '<div class="card"><h3><span class="ico">📼</span> Nostalgia snapshot</h3><ul class="clean">'+nost+'</ul></div>' +
+    '<div class="card"><h3><span class="ico">🔢</span> Life in numbers</h3><div class="rows">' +
+      '<div class="row"><span class="k">Weeks lived</span><span class="v">'+fmtIN(x.days/7)+'</span></div>' +
+      '<div class="row"><span class="k">Hours lived</span><span class="v">'+fmtIN(x.days*24)+'</span></div>' +
+      '<div class="row"><span class="k">Heartbeats (approx)</span><span class="v">'+fmtIN(x.days*100800)+'</span></div>' +
+      '<div class="row"><span class="k">Breaths (approx)</span><span class="v">'+fmtIN(x.days*20160)+'</span></div>' +
+      '<div class="row"><span class="k">Full moons seen</span><span class="v">'+fmtIN(x.days/29.53)+'</span></div>' +
+      '<div class="row"><span class="k">Trips around the Sun</span><span class="v">'+x.age+' and counting ☀️</span></div>' +
+    "</div></div>" +
+  "</div>" +
+
+  '<div class="sharebar">' +
+    '<a class="btn wa" id="waShare" target="_blank" rel="noopener" href="#">💬 Share on WhatsApp</a>' +
+    '<button class="btn" type="button" id="copyBtn">📋 Copy summary</button>' +
+    '<button class="btn grad" type="button" id="toKeepsake">🗞️ Make the keepsake</button>' +
+  "</div>";
+
+  var report = $("report");
+  report.innerHTML = html;
+  report.classList.add("show");
+  var summary = shareText(x);
+  $("waShare").href = "https://wa.me/?text=" + encodeURIComponent(summary);
+  $("copyBtn").addEventListener("click", function(){
+    if (navigator.clipboard) navigator.clipboard.writeText(summary).then(function(){ toast("Summary copied — paste it anywhere 📋"); });
+    else toast("Copy not available in this browser");
+  });
+  $("toKeepsake").addEventListener("click", function(){
+    $("keepsake-block").scrollIntoView({behavior:"smooth"});
+  });
+  if (x.name && !$("kname").value) $("kname").value = x.name;
+  drawKeepsake();
+}
+function shareText(x){
+  var who = x.name ? x.name : "I";
+  var verb = x.name ? "was" : "was";
+  return "🎂 Birthday Kahani\n" + who + " " + verb + " born on " + x.weekday + ", " + x.day + " " +
+    MONTHS[x.month] + " " + x.year + " — " + x.rashi[0] + " rashi, " + x.nak + " nakshatra.\n" +
+    "🇮🇳 India then: PM " + x.pm + ", big film “" + x.film + "”, song “" + x.song + "”.\n" +
+    "💸 Petrol was " + money(x.prices.petrol) + "/litre and gold " + money(x.prices.gold) + " per 10g!\n" +
+    "📺 Bachpan ka TV: " + x.cartoon.channels[0][3].slice(0,3).join(", ") + " — " + x.cartoon.title + ".\n" +
+    (x.famous.length ? "🌟 Shares the birthday with " + x.famous.map(function(f){return f[0];}).join(", ") + ".\n" : "") +
+    "🎉 " + fmtIN(x.days) + " days young and counting.";
+}
+function toast(msg){
+  var t = $("toast"); t.textContent = msg; t.classList.add("show");
+  setTimeout(function(){ t.classList.remove("show"); }, 2600);
+}
+</script>
+<script>
+"use strict";
+/* ---------- keepsake canvas ---------- */
+var keepsakeStyle = "gulabi";
+function wrapText(ctx, text, x, y, maxW, lh, maxLines){
+  var words = String(text).split(" "), line = "", lines = 0;
+  for (var i=0;i<words.length;i++){
+    var test = line ? line+" "+words[i] : words[i];
+    if (ctx.measureText(test).width > maxW && line){
+      ctx.fillText(line, x, y); y += lh; lines++; line = words[i];
+      if (maxLines && lines >= maxLines) return y;
+    } else line = test;
+  }
+  if (line){ ctx.fillText(line, x, y); y += lh; }
+  return y;
+}
+function drawKeepsake(){
+  var c = $("keepsakeCanvas"); if (!c) return;
+  var ctx = c.getContext("2d"), W = c.width, H = c.height;
+  var x = current || buildReport("Aarav", 15, 7, 1995);
+  var name = ($("kname").value || x.name || "Birthday Star").trim() || "Birthday Star";
+  var msg = ($("kmsg").value || "").trim() ||
+    "Janamdin mubarak! Wishing you chai, cake and zero Monday blues.";
+  var vintage = keepsakeStyle === "akhbaar";
+  var bg = vintage ? "#f3e7cf" : "#fff5f8";
+  var ink = vintage ? "#33241a" : "#2c2145";
+  var accent = vintage ? "#8c2f1b" : "#e91e7f";
+  var accent2 = vintage ? "#5b4632" : "#7c3aed";
+  ctx.fillStyle = bg; ctx.fillRect(0,0,W,H);
+  if (!vintage){
+    var g = ctx.createLinearGradient(0,0,W,H);
+    g.addColorStop(0,"rgba(233,30,127,.16)"); g.addColorStop(.55,"rgba(124,58,237,.10)");
+    g.addColorStop(1,"rgba(249,115,22,.16)");
+    ctx.fillStyle = g; ctx.fillRect(0,0,W,H);
+    var cols = ["#e91e7f","#f59e0b","#7c3aed","#0d9488","#f97316"];
+    for (var i=0;i<70;i++){
+      ctx.save();
+      ctx.translate((i*173)%W, (i*271)%H); ctx.rotate(i*0.7);
+      ctx.fillStyle = cols[i%cols.length]; ctx.globalAlpha = .5;
+      ctx.fillRect(-9,-4,18,8); ctx.restore();
+    }
+    ctx.globalAlpha = 1;
+  }
+  ctx.strokeStyle = accent; ctx.lineWidth = vintage ? 6 : 5;
+  ctx.strokeRect(36,36,W-72,H-72);
+  ctx.lineWidth = 1.5; ctx.strokeRect(52,52,W-104,H-104);
+  ctx.fillStyle = ink; ctx.textAlign = "center";
+  ctx.font = (vintage ? "700 40px Georgia, serif" : "700 38px 'Baloo 2', sans-serif");
+  ctx.fillText(vintage ? "The Birthday Akhbaar" : "🎈 Birthday Kahani 🎈", W/2, 128);
+  ctx.font = "600 27px Mukta, sans-serif"; ctx.fillStyle = accent2;
+  ctx.fillText(x.weekday + " · " + x.day + " " + MONTHS[x.month] + " " + x.year + " · Special Edition", W/2, 172);
+  ctx.fillStyle = accent;
+  ctx.font = (vintage ? "900 92px Georgia, serif" : "800 88px 'Baloo 2', sans-serif");
+  var y = wrapText(ctx, vintage ? "EXTRA! EXTRA!" : "A Star Was Born!", W/2, 282, W-170, 96, 2);
+  ctx.fillStyle = ink;
+  ctx.font = (vintage ? "700 58px Georgia, serif" : "800 60px 'Baloo 2', sans-serif");
+  y = wrapText(ctx, "Happy Birthday, " + name + "!", W/2, y+16, W-170, 68, 3);
+  ctx.font = "600 30px Mukta, sans-serif"; ctx.fillStyle = accent2;
+  y = wrapText(ctx, x.rashi[0] + " rashi · " + x.nak + " nakshatra · " + x.gen[0], W/2, y+8, W-190, 40, 2);
+  /* fact box */
+  y += 22;
+  var boxY = y, boxH = 330;
+  ctx.fillStyle = vintage ? "rgba(255,252,240,.75)" : "rgba(255,255,255,.85)";
+  ctx.strokeStyle = accent2; ctx.lineWidth = 2;
+  ctx.beginPath();
+  if (ctx.roundRect) ctx.roundRect(90, boxY, W-180, boxH, 22); else ctx.rect(90, boxY, W-180, boxH);
+  ctx.fill(); ctx.stroke();
+  ctx.textAlign = "left"; ctx.fillStyle = ink;
+  ctx.font = "700 31px Mukta, sans-serif";
+  ctx.fillText("India in " + x.year, 128, boxY+56);
+  ctx.font = "500 29px Mukta, sans-serif";
+  var lines = [
+    "🎬 Big film: " + x.film,
+    "🎵 Song: “" + x.song + "”",
+    "🇮🇳 PM: " + x.pm,
+    "⛽ Petrol: " + money(x.prices.petrol) + "/litre",
+    "🪙 Gold: " + money(x.prices.gold) + " per 10g",
+    "📺 Bachpan ka TV: " + x.cartoon.channels[0][3].slice(0,2).join(", ")
+  ];
+  lines.forEach(function(l, i){ wrapText(ctx, l, 128, boxY+108+i*40, W-256, 38, 1); });
+  y = boxY + boxH + 58;
+  ctx.textAlign = "center"; ctx.fillStyle = ink;
+  ctx.font = "italic 600 33px Mukta, sans-serif";
+  y = wrapText(ctx, "“" + msg + "”", W/2, y, W-220, 44, 4);
+  ctx.font = "700 27px Mukta, sans-serif"; ctx.fillStyle = accent;
+  ctx.fillText(fmtIN(x.days) + " days young · " + x.age + " trips around the Sun ☀️", W/2, H-108);
+  ctx.font = "500 23px Mukta, sans-serif"; ctx.fillStyle = accent2;
+  ctx.fillText("Made with Birthday Kahani — for India, with pyaar", W/2, H-72);
+  var wa = $("waKeepsake");
+  if (wa) wa.href = "https://wa.me/?text=" + encodeURIComponent(
+    "🎂 Happy Birthday, " + name + "! " + msg + "\n\n" + shareText(x));
+}
+
+/* ---------- trivia ---------- */
+var TRIVIA = [
+["In which year did India win its first Cricket World Cup?",["1975","1983","1992","2011"],1,"Kapil's Devils beat the West Indies at Lord's in 1983."],
+["Which film has run in a Mumbai theatre since 1995?",["Sholay","Hum Aapke Hain Koun..!","Dilwale Dulhania Le Jayenge","Kuch Kuch Hota Hai"],2,"DDLJ has played at Maratha Mandir for decades."],
+["What was India's first satellite called?",["Rohini","Aryabhata","INSAT-1A","Chandrayaan-1"],1,"Aryabhata launched in 1975."],
+["Who is known as the 'Missile Man of India'?",["Vikram Sarabhai","Homi Bhabha","A. P. J. Abdul Kalam","Satish Dhawan"],2,"Dr Kalam led India's missile programme."],
+["The IPL began in which year?",["2005","2007","2008","2010"],2,"The first IPL season was 2008, won by Rajasthan Royals."],
+["Which city is called the 'Manchester of India'?",["Surat","Ahmedabad","Ludhiana","Kanpur"],1,"Ahmedabad, for its textile mills."],
+["Who composed 'Jai Ho', the Oscar-winning song?",["A. R. Rahman","Pritam","Anirudh","Vishal Dadlani"],0,"A. R. Rahman won two Oscars for Slumdog Millionaire."],
+["India's Constitution came into force on…",["15 Aug 1947","26 Jan 1950","26 Nov 1949","2 Oct 1950"],1,"26 January 1950 — Republic Day."],
+["Which Indian won the first individual Olympic gold?",["P. V. Sindhu","Neeraj Chopra","Abhinav Bindra","Mary Kom"],2,"Abhinav Bindra, shooting, Beijing 2008."],
+["'Mera Joota Hai Japani' is from which film?",["Awaara","Shree 420","Barsaat","Anari"],1,"Raj Kapoor's Shree 420 (1955)."],
+["Chandrayaan-3 landed near the Moon's…",["equator","north pole","south pole","dark side centre"],2,"India became the first to land near the lunar south pole in 2023."],
+["UPI was launched in India in which year?",["2012","2014","2016","2019"],2,"UPI launched in 2016 — now billions of payments a month."],
+["India's first channel just for kids, Cartoon Network, launched in…",["1991","1995","1999","2004"],1,"Cartoon Network India launched on 1 May 1995 — at first it shared the day with old movies."],
+["Whose Hindi commentary made Takeshi's Castle a Pogo legend?",["Kapil Sharma","Jaaved Jaaferi","Navjot Singh Sidhu","Annu Kapoor"],1,"Jaaved Jaaferi's 'General ke jaanbaaz' commentary ran on Pogo from 2005."],
+["Chhota Bheem first premiered on which channel in 2008?",["Hungama","Nickelodeon","Cartoon Network","Pogo"],3,"Dholakpur's hero started on Pogo in 2008."]
+];
+var quizState = null;
+function startQuiz(){
+  var now = new Date();
+  var seed = now.getFullYear()*372 + (now.getMonth()+1)*31 + now.getDate();
+  var pool = TRIVIA.slice(), picked = [];
+  for (var i=0;i<5;i++){ seed = (seed*1103515245+12345)%2147483648; picked.push(pool.splice(seed%pool.length,1)[0]); }
+  quizState = { qs:picked, idx:0, score:0, answered:false };
+  renderQuiz();
+}
+function renderQuiz(){
+  var box = $("quiz"), s = quizState;
+  if (s.idx >= s.qs.length){
+    var msg = s.score===5 ? "Full marks! Mummy would frame this. 🏆" :
+      s.score>=3 ? "Solid — chai and pakodas earned. ☕" : "Arre, koi baat nahi — tomorrow is a fresh set. 🌱";
+    box.innerHTML = '<div class="quizmeta"><span>Done!</span><span>Score: '+s.score+' / 5</span></div>' +
+      '<p class="q">'+msg+'</p><div class="sharebar"><button class="btn grad" type="button" id="quizAgain">Play again</button>' +
+      '<a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/?text=' +
+      encodeURIComponent("🏏 I scored "+s.score+"/5 on today's Birthday Kahani India trivia. Beat that!") +
+      '">💬 Challenge family on WhatsApp</a></div>';
+    $("quizAgain").addEventListener("click", startQuiz);
+    return;
+  }
+  var q = s.qs[s.idx];
+  box.innerHTML = '<div class="quizmeta"><span>Question '+(s.idx+1)+' of 5</span><span>Score: '+s.score+'</span></div>' +
+    '<p class="q">'+q[0]+'</p><div class="opts">' +
+    q[1].map(function(o,i){ return '<button type="button" data-opt="'+i+'">'+o+'</button>'; }).join("") +
+    '</div><p class="note" id="quizWhy" style="display:none"></p>' +
+    '<div class="sharebar" id="quizNextWrap" style="display:none"><button class="btn grad" type="button" id="quizNext">' +
+    (s.idx===4 ? "See my score" : "Next question →") + "</button></div>";
+  s.answered = false;
+  Array.prototype.forEach.call(box.querySelectorAll("[data-opt]"), function(btn){
+    btn.addEventListener("click", function(){
+      if (s.answered) return; s.answered = true;
+      var pick = +btn.getAttribute("data-opt"), right = q[2];
+      Array.prototype.forEach.call(box.querySelectorAll("[data-opt]"), function(b){
+        var i = +b.getAttribute("data-opt");
+        if (i===right) b.classList.add("right");
+        else if (i===pick) b.classList.add("wrong");
+        b.disabled = true;
+      });
+      if (pick===right) s.score++;
+      var why = $("quizWhy");
+      why.style.display = "block";
+      why.textContent = (pick===right ? "✅ Sahi jawaab! " : "❌ Arre! ") + q[3];
+      $("quizNextWrap").style.display = "flex";
+      $("quizNext").addEventListener("click", function(){ s.idx++; renderQuiz(); });
+    });
+  });
+}
+
+/* ---------- init ---------- */
+function fillSelects(){
+  var d=$("day"), m=$("month"), y=$("year"), i;
+  d.innerHTML = '<option value="">DD</option>';
+  for (i=1;i<=31;i++) d.innerHTML += '<option value="'+i+'">'+i+"</option>";
+  m.innerHTML = '<option value="">Month</option>';
+  MONTHS.forEach(function(name,i){ m.innerHTML += '<option value="'+i+'">'+name+"</option>"; });
+  y.innerHTML = '<option value="">YYYY</option>';
+  var nowY = new Date().getFullYear();
+  for (i=nowY;i>=1947;i--) y.innerHTML += '<option value="'+i+'">'+i+"</option>";
+}
+function confetti(){
+  var box = $("confetti"), cols=["#e91e7f","#f59e0b","#7c3aed","#0d9488","#f97316","#38bdf8"], html="";
+  for (var i=0;i<46;i++){
+    html += '<i style="left:'+((i*37)%100)+'%;top:'+((i*53)%620)+'px;background:'+cols[i%cols.length]+
+      ";transform:rotate("+((i*47)%180)+'deg)"></i>';
+  }
+  box.innerHTML = html;
+}
+function unlock(day, month, year, scroll){
+  var name = $("name").value.trim();
+  var x = buildReport(name, day, month, year);
+  renderReport(x);
+  if (scroll) $("report").scrollIntoView({behavior:"smooth", block:"start"});
+}
+document.addEventListener("DOMContentLoaded", function(){
+  fillSelects(); confetti(); startQuiz();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(drawKeepsake);
+  else drawKeepsake();
+  $("picker").addEventListener("submit", function(e){
+    e.preventDefault();
+    var day=+$("day").value, month=$("month").value, year=+$("year").value, err=$("err");
+    err.style.display="none";
+    if (!day || month==="" || !year){
+      err.textContent = "Arre, poori date chahiye — day, month aur year teeno select karo 🎂";
+      err.style.display="block"; return;
+    }
+    month = +month;
+    var check = new Date(year, month, day);
+    if (check.getDate()!==day || check.getMonth()!==month){
+      err.textContent = day+" "+MONTHS[month]+" "+year+" calendar mein hai hi nahi — date check karo 📅";
+      err.style.display="block"; return;
+    }
+    if (check > new Date()){
+      err.textContent = "Yeh date toh future mein hai! Time traveller ho kya? 🚀";
+      err.style.display="block"; return;
+    }
+    unlock(day, month, year, true);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-try]"), function(btn){
+    btn.addEventListener("click", function(){
+      var p = btn.getAttribute("data-try").split("|");
+      $("day").value=p[0]; $("month").value=+p[1]-1; $("year").value=p[2];
+      unlock(+p[0], +p[1]-1, +p[2], true);
+    });
+  });
+  $("styleGulabi").addEventListener("click", function(){
+    keepsakeStyle="gulabi";
+    $("styleGulabi").setAttribute("aria-pressed","true");
+    $("styleAkhbaar").setAttribute("aria-pressed","false");
+    drawKeepsake();
+  });
+  $("styleAkhbaar").addEventListener("click", function(){
+    keepsakeStyle="akhbaar";
+    $("styleAkhbaar").setAttribute("aria-pressed","true");
+    $("styleGulabi").setAttribute("aria-pressed","false");
+    drawKeepsake();
+  });
+  $("kname").addEventListener("input", drawKeepsake);
+  $("kmsg").addEventListener("input", drawKeepsake);
+  $("downloadBtn").addEventListener("click", function(){
+    var c = $("keepsakeCanvas");
+    var name = (($("kname").value||"birthday").trim()||"birthday").replace(/[^\w\- ]+/g,"").trim().replace(/\s+/g,"-").toLowerCase();
+    if (c.toBlob){
+      c.toBlob(function(blob){
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "birthday-kahani-" + name + ".png";
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function(){ URL.revokeObjectURL(a.href); }, 4000);
+        toast("Keepsake downloaded 🗞️");
+      }, "image/png");
+    } else toast("Download not supported in this browser");
+  });
+});
+</script>
+</body>
+</html>
